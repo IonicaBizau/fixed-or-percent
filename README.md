@@ -35,7 +35,8 @@ console.log(fixedOrPercent("10%", 420));
 
 ## :memo: Documentation
 
-### `fixedOrPercent(input, total)`
+### `fixedOrPercent(input, total)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the fixed or percent value.
 
 #### Params

@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `fixedOrPercent(input, total)`
+### `fixedOrPercent(input, total)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the fixed or percent value.
 
 #### Params
